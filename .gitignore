@@ -1,0 +1,13 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local secrets & temporary eval workspaces
+.env
+.env.*
+*-workspace/
